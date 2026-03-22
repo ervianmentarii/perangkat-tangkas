@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom"
+import { Navbar } from "../../../component/Navbar"
+
 export const SignUp = () => {
     return (<>
+    <Navbar/>
     <div
   className="container d-flex justify-content-center align-items-center"
   style={{ minHeight: "100vh" }}

@@ -70,6 +70,9 @@ export const Sidebar = () => {
           >
             <i className={`"bi ${showFavoritesOnly ? 'bi-arrow-left' : 'bi-star'} me-1`}></i> {showFavoritesOnly ? "Kembali ke Default" : "List Favorit"}
           </button>
+           <Link to="/discussion" className="btn btn-sm btn-outline-success">
+            <i className="bi bi-bug me-1"></i> Discussion
+          </Link>
           <Link to="/report-bug" className="btn btn-sm btn-outline-danger">
             <i className="bi bi-bug me-1"></i> Report Bug/Feedback
           </Link>

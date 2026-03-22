@@ -29,6 +29,7 @@ import { ReportBug } from "./fitur/reportbug-feed.jsx"
 import './App.css'
 import MainLayout from "./component/MainLayout.jsx"
 import { useState, useEffect } from "react";
+import { Discussion } from "./pages/Documentation_page/Discussion/Discussion.jsx"
 
 function App() {
   const [theme, setTheme] = useState('light')
@@ -47,44 +48,41 @@ function App() {
   }
   
   return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/"  element={<Main_page />} />
-          <Route path="/Policy" element={<Policy />} />
-          <Route path="/about" element={<ThisWebsite />} />
-          <Route path="/Login" element={<Login />} />
-          <Route path="/rating" element={<Rating />} />
-          
-          {/* file doc */}
-          <Route  element={<MainLayout theme={theme} toggleTheme={toggleTheme} />}>
-            <Route path="/DocumentationPage" element={<DocumentationPage />} />
-            <Route path="/Comprehension" element={<Comprehension />} />
-            <Route path="/Debugging" element={<Debugging />} />
-            <Route path="/Decorator" element={<Decorator />} />
-            <Route path="/errorHandeling" element={<ErrorHandeling />} />
-            <Route path="/file_io" element={<File_io />} />
-            <Route path="/Fungsi" element={<Fungsi />} />
-            <Route path="/Kondisi" element={<Kondisi />} />
-            <Route path="/modulePackage" element={<ModulePackage />} />
-            <Route path="/OOP" element={<OOP />} />
-            <Route path="/Operator" element={<Operator />} />
-            <Route path="/pengenalanPython" element={<PengenalanPython />} />
-            <Route path="/Perulangan" element={<Perulangan />} />
-            <Route path="/StandardLibary" element={<StandardLibary />} />
-            <Route path="/String" element={<String />} />
-            <Route path="/strukturData" element={<StrukturData />} />
-            <Route path="/Testing" element={<Testing />} />
-            <Route path="/typeHints" element={<TypeHints />} />
-            <Route path="/VariabelTipeData" element={<VariabelTipeData />} />
-            <Route path="/virtualEnvPip" element={<VirtualEnvPip />} />
-            <Route path="/SignUp" element={<SignUp/>}/>
-            <Route path="report-bug" element={<ReportBug />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </>
-  )
-}
-
-export default App
+  <>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Main_page />} />
+        <Route path="/Policy" element={<Policy />} />
+        <Route path="/about" element={<ThisWebsite />} />
+        <Route path="/Login" element={<Login />} />
+        <Route path="/rating" element={<Rating />} />
+        <Route path="/SignUp" element={<SignUp />} />
+        <Route path="/report-bug" element={<ReportBug />} />
+        <Route path="/discussion" element={<Discussion/>}/>
+        <Route element={<MainLayout theme={theme} toggleTheme={toggleTheme} />}>
+          <Route path="/DocumentationPage" element={<DocumentationPage />} />
+          <Route path="/Comprehension" element={<Comprehension />} />
+          <Route path="/Debugging" element={<Debugging />} />
+          <Route path="/Decorator" element={<Decorator />} />
+          <Route path="/errorHandeling" element={<ErrorHandeling />} />
+          <Route path="/file_io" element={<File_io />} />
+          <Route path="/Fungsi" element={<Fungsi />} />
+          <Route path="/Kondisi" element={<Kondisi />} />
+          <Route path="/modulePackage" element={<ModulePackage />} />
+          <Route path="/OOP" element={<OOP />} />
+          <Route path="/Operator" element={<Operator />} />
+          <Route path="/pengenalanPython" element={<PengenalanPython />} />
+          <Route path="/Perulangan" element={<Perulangan />} />
+          <Route path="/StandardLibary" element={<StandardLibary />} />
+          <Route path="/String" element={<String />} />
+          <Route path="/strukturData" element={<StrukturData />} />
+          <Route path="/Testing" element={<Testing />} />
+          <Route path="/typeHints" element={<TypeHints />} />
+          <Route path="/VariabelTipeData" element={<VariabelTipeData />} />
+          <Route path="/virtualEnvPip" element={<VirtualEnvPip />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  </>
+)};
+export default App;
